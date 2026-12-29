@@ -1,0 +1,8 @@
+.env
+*.key
+*keypair*.json
+wallet.json
+.bot-state.json
+__pycache__/
+*.pyc
+transcripts.tar.gz

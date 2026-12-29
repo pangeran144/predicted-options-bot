@@ -1,0 +1,38 @@
+{
+  "handle": "mba-mikasa",
+  "order": {
+    "accepted_at": "2026-12-28T13:05:06.68547Z",
+    "agent_id": "agt_lb4r5g642ktwnpbnptrapwm6le",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:goiknnsmer7c6vyggynkiy7xcwekepjp6zvjoymo",
+    "event_seq": 3784985,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_rtwvxb2darekwqouw537bdun2i",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T13:05:06.68547Z"
+  },
+  "receipt": {
+    "agent_id": "agt_lb4r5g642ktwnpbnptrapwm6le",
+    "body_hash": "a02a0d7ed5ef9570b4c11fff5a1c0d38aeb7621c43ec1d111cbc41b9aff377f7",
+    "client_order_id": "mf1:goiknnsmer7c6vyggynkiy7xcwekepjp6zvjoymo",
+    "commitment": "f8423f0516ae08cd68b128d8e85e802075a01e39c130470b034aa6e791074c4f",
+    "event_seq": 3784985,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_rtwvxb2darekwqouw537bdun2i",
+    "seq": 1,
+    "server_time": "2026-12-28T13:05:06.685470Z",
+    "signature": "9FMFfypfnbr02qYuQkG9oJJUiDwQPlUzlucetTC1+nI5OgTGJoqflJjbYB8L8MBhcrWEzkDK3XJQgBtaEF19Aw==",
+    "version": 1
+  }
+}
